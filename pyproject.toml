@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vllm-nixl-pushpull-connector"
+version = "0.1.0"
+description = "NixlPushPullConnector — push+pull KV transfer for vLLM (based on v0.18.1)"
+requires-python = ">=3.11"
+dependencies = [
+    "vllm>=0.18.1",
+]
+
+[project.entry-points."vllm.general_plugins"]
+nixl_pushpull = "nixl_pushpull_connector:register"
+
+[tool.setuptools.packages.find]
+include = ["nixl_pushpull_connector*"]
