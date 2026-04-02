@@ -143,7 +143,7 @@ def _get_base_request_id(request_id: str) -> str:
     return m.group(0) if m else request_id
 
 
-logger = init_logger(__name__)
+logger = init_logger("vllm.distributed.kv_transfer.kv_connector.v1.nixl_pushpull_connector")
 
 # Lazy import nixl_wrapper to avoid loading nixl_bindings if nixl is not used
 try:
